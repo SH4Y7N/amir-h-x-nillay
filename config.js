@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
     primaryCta: "بریم ببینیم چی داریم؟",
     secondaryCta: "یه پیام کوچولو",
     image:
-      "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREZhTbUQYtK9JJL-eB7Wnb5hkd75dfBwhOfgB4PeRmxKCyVFDf1JOX1JQ&s=10",
     imageAlt: "عکس فضای عاشقانه و گرم",
   },
 
